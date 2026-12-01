@@ -84,6 +84,14 @@ $\small\color{#875556}{\textsf{ . }}$  <a href="https://github.com/RE1GNEIVN" ta
 $\text{\color{#4F6ABA}big thanks to}$ㅤㅤㅤ
    <sub><a href="https://github.com/pt-fashion" target="_blank">PT-FASHION</a>
    </small>
+    <sub><a href="https://github.com/Ponytowns-rewards" target="_blank">PONY-TOWN-AWARDS</a>
+   </small>
+     <sub><a href="https://github.com/juminotown" target="_blank">JUMINOTOWNS</a>
+   </small>
+      <sub><a href="https://github.com/piddlesjet" target="_blank">PIDDLESJET</a>
+   </small>
+       <sub><a href="https://github.com/pony-town-nominations" target="_blank">PONY-TOWN-NOMINATIONS</a>
+   </small>
   </br>⠀
 </details>
 
