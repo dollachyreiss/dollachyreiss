@@ -80,7 +80,7 @@ $\small\color{#875556}{\textsf{ . }}$  <a href="https://github.com/RE1GNEIVN" ta
   ㅤㅤ 
   <br>
   
-  <details><summary>‎ ‎　　 ‎ ‎ ‎ $${\color{#‎d5e7f0} 𝓣akeꪀ}$$　 ‎ ‎　.　 ‎ 　 $${\color{#7594b2} ‎7teeꪀ!}$$‎　 ‎ ‎　 　<img width="52" height="18" alt="Image" src="https://github.com/user-attachments/assets/57914987-31e8-4ee6-92dd-10af6e4bc051" /> ‎  　 ‎ 　 ‎ ‎　 　 ‎ ‎ㅤ꒰ INFP ꒱　 　<img width="20" height="20" alt="Image" src="https://github.com/user-attachments/assets/97a63219-6ce5-48f4-82c3-5e2329c1c421" /> </summary>ㅤ⠀ 
+  <details><summary>‎ ‎　　 ‎ ‎ ‎ $${\color{#‎d5e7f0} 𝓣akeꪀ}$$　 ‎ ‎　.　 ‎ 　 $${\color{#7594b2} ‎7teeꪀ!}$$‎　 ‎ ‎　 　<img width="52" height="18" alt="Image" src="https://github.com/user-attachments/assets/57914987-31e8-4ee6-92dd-10af6e4bc051" /> ‎  　 ‎ 　 ‎ ‎　 　 ‎ ‎ㅤ꒰ ESFP ꒱　 　<img width="20" height="20" alt="Image" src="https://github.com/user-attachments/assets/97a63219-6ce5-48f4-82c3-5e2329c1c421" /> </summary>ㅤ⠀ 
 $\text{\color{#4F6ABA}big thanks to}$ㅤㅤㅤ
    <sub><a href="https://github.com/pt-fashion" target="_blank">PT-FASHION</a>
    </small>ㅤㅤ
@@ -88,9 +88,12 @@ $\text{\color{#4F6ABA}big thanks to}$ㅤㅤㅤ
     </small>ㅤㅤ
      <sub><a href="https://github.com/juminotown" target="_blank">JUMINOTOWNS</a>
    </small>ㅤㅤ
-      <sub><a href="https://github.com/piddlesjet" target="_blank">PIDDLESJET</a>
+      <sub><a href="https://github.com/piddlesjet" target="_blank">PIDDLESJET</a>ㅤㅤ
    </small>
-       <sub><a href="https://github.com/pony-town-nominations" target="_blank">PONY-TOWN-NOMINATIONS</a>
+       <sub><a href="https://github.com/pony-town-nominations" target="_blank">PONY-TOWN-NOMINATIONS</a>ㅤㅤ
+   </small>ㅤㅤ
+        <sub><a
+      href="https://github.com/marvelous-pt" target="_blank">MARVELOUS-PT</a>ㅤㅤ
    </small>ㅤㅤ
   </br>⠀
 </details>
