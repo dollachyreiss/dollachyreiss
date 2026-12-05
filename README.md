@@ -110,6 +110,15 @@ $\text{\color{#4F6ABA}big thanks to}$ㅤㅤㅤ
 </div>
 
 <br>
+<div align="center">
+</p>
+  <br>
+  <a href="https://colormytree.me/2026/01M8RRG03FWM3BC776GMFJ0GJ0">
+    <img width="156" height="156" alt="ezgif-47e1589732bee5c2" src="https://github.com/user-attachments/assets/695a2bff-a77b-42e0-ab84-3d3a58c9ae70" /> 
+  </a>
+  <p>
+
+</div>
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 ㅤ<details>
   <summary>‎ ‎　　 ‎ ‎ ‎ SUM INFO!!! 　　/ㅤㅤㅤ𝗐ℎ𝖾𝗋𝖾 ?　﹕　im u𝘀uαʅly　　 aɾo𝘂𝗻d ˚ ݂ ֹ 　　 toy 　　 ѕтαѕн 　, ID / SAFE SERVER ! ㅤㅤㅤㅤㅤㅤㅤ <img width="26" height="21" alt="Image" src="https://github.com/user-attachments/assets/fa6c521c-0bb9-4919-be60-41e8d343fd4c" />ㅤㅤㅤ ‎ ‎ ‎</summary>ㅤ⠀ 
