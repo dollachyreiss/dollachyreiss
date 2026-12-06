@@ -116,13 +116,17 @@ $\text{\color{#4F6ABA}big thanks to}$ㅤㅤㅤ
   <br>
   <a href="https://colormytree.me/2026/01M8RRG03FWM3BC776GMFJ0GJ0">
     <img width="156" height="156" alt="ezgif-47e1589732bee5c2" src="https://github.com/user-attachments/assets/695a2bff-a77b-42e0-ab84-3d3a58c9ae70" /> 
+  </a>‎ ‎　 　 <a href="https://rentry.co/dollachyreiss"> 
+   <img width="156" height="156" alt="ezgif-6f0645e009ebd7d3" src="https://github.com/user-attachments/assets/8935366c-61de-4665-91ac-755ca1f82807" />
+  </a> ‎ ‎　 　 <a href="https://colormytree.me/2026/01M8RRG03FWM3BC776GMFJ0GJ0">
+    <img width="156" height="156" alt="ezgif-60b8e67687fc5d0c (1)" src="https://github.com/user-attachments/assets/2595f9b8-aff0-4624-86a6-ba159aad64e5" />
   </a>
   <p>
 
 </div>
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 ㅤ<details>
-  <summary>‎ ‎　　 ‎ ‎ ‎ SUM INFO!!! 　　/ㅤㅤㅤ𝗐ℎ𝖾𝗋𝖾 ?　﹕　im u𝘀uαʅly　　 aɾo𝘂𝗻d ˚ ݂ ֹ 　　 toy 　　 ѕтαѕн 　, ID / SAFE SERVER ! ㅤㅤㅤㅤㅤㅤㅤ <img width="26" height="21" alt="Image" src="https://github.com/user-attachments/assets/fa6c521c-0bb9-4919-be60-41e8d343fd4c" />ㅤㅤㅤ ‎ ‎ ‎</summary>ㅤ⠀ 
+  <summary>‎ ‎　　 ‎ ‎ ‎ SUM INFO!!! (if you're lazy to open rentry)ㅤㅤㅤ𝗐ℎ𝖾𝗋𝖾 ?　﹕　im u𝘀uαʅly　　 aɾo𝘂𝗻d ˚ ݂ ֹ 　　 toy 　　 ѕтαѕн 　, ID / SAFE SERVER ! ㅤㅤㅤㅤㅤㅤㅤ <img width="26" height="21" alt="Image" src="https://github.com/user-attachments/assets/fa6c521c-0bb9-4919-be60-41e8d343fd4c" />ㅤㅤㅤ ‎ ‎ ‎</summary>ㅤ⠀ 
 <div align="left">
   ꒰ა︵ㅤㅤㅤㅤㅤㅤI'M $${\color{#9dbdce} AFK}$$ $${\color{#7594b2}MOST}$$ OF THE TIME so please w2i , I HAVE like 300 𝘴𝘵𝘺𝘭𝘦𝘴 𝘪𝘮 ⠀ ⠀ 𝘷𝘦𝘳𝘺 $${\color{#AAAAAA}𝘪𝘯𝘤𝘰𝘯𝘴𝘪𝘴𝘵𝘦𝘯𝘵}$$ he𝘩
 </div>
