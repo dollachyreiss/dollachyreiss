@@ -76,7 +76,7 @@ $\small\color{#875556}{\textsf{ . }}$  <a href="https://github.com/RE1GNEIVN" ta
 </div>⠀
   ㅤㅤㅤㅤㅤㅤㅤㅤㅤ
   ㅤ ⑅⃛   ݁ㅤㅤㅤㅤ ⠀⠀ ⠀⠀.ㅤㅤ⪩⪨.ㅤㅤㅤ'ㅤㅤㅤㅤㅤ˚⑅།་
-  ㅤㅤㅤઇ 　ㅤㅤㅤㅤ𓍼ㅤ<img width="20" height="20" alt="tumblr_a1160a3b17834d84015d0f1701b8b7f7_fc2a09aa_75" src="https://github.com/user-attachments/assets/bbfabb14-ead9-4cfa-a948-5275f3520725" />ㅤㅤ♡. ㅤㅤ⠀ㅤㅤㅤ　 ݂ ֹ　
+  ㅤㅤㅤઇ 　ㅤㅤㅤㅤ𓍼ㅤㅤㅤ<img width="20" height="20" alt="tumblr_a1160a3b17834d84015d0f1701b8b7f7_fc2a09aa_75" src="https://github.com/user-attachments/assets/bbfabb14-ead9-4cfa-a948-5275f3520725" />ㅤㅤ♡. ㅤㅤ⠀ㅤ　 ݂ ֹ　ㅤㅤ<img width="20" height="20" alt="86fhwu" src="https://github.com/user-attachments/assets/5d4c06a0-9b46-44ce-acb9-ee18e2eabd07" />
   ㅤㅤ 
   <div align="center">
  <br>
