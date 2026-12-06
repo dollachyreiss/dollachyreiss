@@ -78,7 +78,8 @@ $\small\color{#875556}{\textsf{ . }}$  <a href="https://github.com/RE1GNEIVN" ta
   ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ⠀ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ ⠀⠀ ⠀⠀.ㅤㅤ⪩⪨.ㅤㅤㅤ'ㅤㅤㅤㅤㅤㅤ
   ㅤㅤㅤઇ 　　 ݂ ֹ　
   ㅤㅤ 
-  <br>
+  <div align="center">
+ <br>
   
   <details><summary>‎ ‎　　 ‎ ‎ ‎ $${\color{#‎d5e7f0} 𝓣akeꪀ}$$　 ‎ ‎　.　 ‎ 　 $${\color{#7594b2} ‎7teeꪀ!}$$‎　 ‎ ‎　 　<img width="52" height="18" alt="Image" src="https://github.com/user-attachments/assets/57914987-31e8-4ee6-92dd-10af6e4bc051" /> ‎  　 ‎ 　 ‎ ‎　 　 ‎ ‎ㅤ꒰ ESFP ꒱　 　<img width="20" height="20" alt="Image" src="https://github.com/user-attachments/assets/97a63219-6ce5-48f4-82c3-5e2329c1c421" /> </summary>ㅤ⠀ 
 $\text{\color{#4F6ABA}big thanks to}$ㅤㅤㅤ
@@ -97,7 +98,7 @@ $\text{\color{#4F6ABA}big thanks to}$ㅤㅤㅤ
    </small>ㅤㅤ
   </br>⠀
 </details>
-
+        </div>
 
 <sub><a href="https://rentry.co/etherealchyreignv" target="_blank">𝗋𝖾𝗇𝗍𝗋𝗒</a> $\small\color{#000000}{\textsf{ㅤㅤㅤ}}$ <a href="https://c4nibaydoll.atabook.org/" target="_blank">新𝖻𝗈𝗈𝗄</a> $\small\color{#000000}{\textsf{ㅤㅤㅤ}}$ <a href="https://guns.lol/fragile4ngelll" target="_blank">guns.lol</a> $\small\color{#000000}{\textsf{ㅤㅤㅤ}}$<a href="https://plkadotbuwn.straw.page" target="_blank">straw</a>
 </small>
