@@ -72,7 +72,7 @@ $\small\color{#875556}{\textsf{ . }}$  <a href="https://github.com/RE1GNEIVN" ta
 
 <small>
 <div align="center">
-  $\text{\color{#90a6b2}𓂃}$⠀⠀ $\text{\color{#9aafbe}࿔ 𝃛𝃛}$‎ㅤ<img width="20" height="20" alt="Image" src="https://github.com/user-attachments/assets/6c6e4d8b-4400-4153-af7f-63e72faabbd0" />  ‎ ‎ㅤㅤ . $\text{\color{#9fb2c2}𝗖​̲𝗵​̲𝘆rᥱᎥ𑂘᥉}$ㅤㅤ. $\text{\color{#a4b7c8}𓈒 𓏼˚}$ㅤㅤ. $\text{\color{#a4b7c8}ₒᵣ}$ㅤㅤ - ,, $\text{\color{#b0bfd2}իy𐐫ɾ𐓠}$ㅤ⠀⠀ ⠀$\text{\color{#b6c4d6}꒱ ᩧ𓈒}$
+  $\text{\color{#90a6b2}𓂃}$⠀⠀ $\text{\color{#9aafbe}࿔ 𝃛𝃛}$‎ㅤ<img width="20" height="20" alt="Image" src="https://github.com/user-attachments/assets/6c6e4d8b-4400-4153-af7f-63e72faabbd0" />  ‎ ‎ㅤㅤ . $\text{\color{#9fb2c2}𝗖​̲𝗵​̲𝘆rᥱᎥ𑂘᥉}$ㅤㅤ. $\text{\color{#a4b7c8}𓈒 𓏼˚}$ㅤㅤ. $\text{\color{#a4b7c8}ₒᵣ}$ㅤㅤ - ,, $\text{\color{#b0bfd2}իy𐐫ɾ𐓠}$ㅤ⠀⠀ ⠀. $\text{\color{#b6c4d6}꒱ ᩧ𓈒}$
 </div>⠀
   ㅤㅤㅤㅤㅤㅤㅤㅤㅤ
   ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ⠀ㅤㅤㅤㅤ ⑅⃛   ݁ㅤㅤㅤㅤ ⠀⠀ ⠀⠀.ㅤㅤ⪩⪨.ㅤㅤㅤ'ㅤㅤㅤㅤㅤ˚⑅།་
