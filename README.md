@@ -28,7 +28,8 @@
 
 <div align="center">
 
-<img width="376" height="668" alt="Image" src="https://github.com/user-attachments/assets/90945355-4cbf-4f36-bc94-5c65b3dd7bda" /> 
+<img width="376" height="668" alt="ezgif-15d15a20b2d17273" src="https://github.com/user-attachments/assets/ee34ba75-572c-40d8-a550-c9475f15bf92" />
+ 
 </div>
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ ⠀ ⠀⠀ ⠀ ⠀⠀ ⠀ ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ ⠀ ⠀⠀ ⠀ ⠀⠀ ⠀ 
 <div align="center">
@@ -125,7 +126,11 @@ $\text{\color{#8ea3af}big}$ $\text{\color{#9eb1c1}thanks}$ $\text{\color{#aebdd0
 
 </div>
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
-ㅤ<details>
+ㅤ
+<div align="center">
+ <img width="474" height="78" alt="Tak berjudul569_20261206231501" src="https://github.com/user-attachments/assets/e242e61b-afbd-45cd-9fb2-ebb7c1471a8a" />
+</div>
+<details>
   <summary>‎ . $\text{\color{#8fa4b0}𝗦𝗨𝗠}$ $\text{\color{#8fa4b0}I𝗡𝗙𝗢!!}$ $\text{\color{#95abb9}(if}$ $\text{\color{#95abb9}yσu're}$ $\text{\color{#9fb2c2}lαzy}$ $\text{\color{#9fb2c2}to}$ $\text{\color{#9fb2c2}σpen}$ $\text{\color{#9fb2c2}rentry}$ㅤㅤ. $\text{\color{#abbcce}𝗐ℎ𝖾ɾ𝖾 ?　﹕}$ $\text{\color{#abbcce}im usually}$　　 . $\text{\color{#b2c1d3}aɾo𝘂𝗻d ˚ ݂ ֹ }$ $\text{\color{#b2c1d3}toy}$ $\text{\color{#bdcada}　 ѕтαѕн }$ $\text{\color{#bdcada}　 , 𝗜𝗗 / 𝗦𝗔𝗙𝗘 SERVER ! ㅤㅤ. ㅤ}$ <sub><a href="https://basic-dni.crd.co/" target="_blank">BASIC-DNI</a>
    </small>ㅤㅤㅤㅤㅤㅤ <img width="25" height="25" alt="4c0ab846-original" src="https://github.com/user-attachments/assets/8bf4d8d5-1684-485f-a899-eeb4f8c1a6d0" />ㅤㅤㅤ ‎ ‎ ‎</summary>ㅤ⠀ 
 <div align="left">
