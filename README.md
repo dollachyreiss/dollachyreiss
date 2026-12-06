@@ -72,7 +72,7 @@ $\small\color{#875556}{\textsf{ . }}$  <a href="https://github.com/RE1GNEIVN" ta
 
 <small>
 <div align="center">
-  𓂃⠀⠀ ‎ ๑ㅤ<img width="20" height="20" alt="Image" src="https://github.com/user-attachments/assets/6c6e4d8b-4400-4153-af7f-63e72faabbd0" />  ‎ ‎ㅤㅤ  . ​̲$${\color{#8EA3AF}𝗖​̲𝗵​̲𝘆rᥱᎥ𑂘᥉}$$ㅤㅤㅤ︵ㅤㅤ ₒᵣㅤㅤ - ,, իy𐐫ɾ𐓠ㅤ⠀⠀ ⠀꒱ ᩧ𓈒
+  𓂃⠀⠀ ‎ ๑ㅤ<img width="20" height="20" alt="Image" src="https://github.com/user-attachments/assets/6c6e4d8b-4400-4153-af7f-63e72faabbd0" />  ‎ ‎ㅤㅤ  . ​$${color{#8EA3AF}𝗖​̲𝗵​̲𝘆rᥱᎥ𑂘᥉}$$ㅤㅤㅤ︵ㅤㅤ ₒᵣㅤㅤ - ,, իy𐐫ɾ𐓠ㅤ⠀⠀ ⠀꒱ ᩧ𓈒
 </div>⠀
   ㅤㅤㅤㅤㅤㅤㅤㅤㅤ
   ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ⠀ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ ⠀⠀ ⠀⠀.ㅤㅤ⪩⪨.ㅤㅤㅤ'ㅤㅤㅤㅤㅤㅤ
