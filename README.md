@@ -33,7 +33,7 @@
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ ⠀ ⠀⠀ ⠀ ⠀⠀ ⠀ ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ ⠀ ⠀⠀ ⠀ ⠀⠀ ⠀ 
 <div align="center">
   <details>
-  <summary> $${\color{#7594b2}<3}$$ </summary>
+  <summary> $${\color{#7594b2}ෆ}$$ </summary>
    ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀⠀⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀⠀⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀⠀ ⠀ ⠀ ⠀
    <div align="center">
     close : <a href="https://github.com/H0-NEYH" target="_blank">honey</a>
@@ -51,7 +51,7 @@ $\small\color{#875556}{\textsf{ . }}$  <a href="https://github.com/RE1GNEIVN" ta
   ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀⠀⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀⠀⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ 
   </div>
   <div align="center">
-   <img width="20" height="20" alt="Image" src="https://github.com/user-attachments/assets/1825a3c0-36bb-4668-8ebd-a0d33e3a10e4" />⠀ ⠀ ⠀ ⠀ ⠀ ⠀꒰ ^. .^ ꒱⠀ ⠀ ⠀ ⠀ ⠀ ⠀
+   <img width="20" height="20" alt="Image" src="https://github.com/user-attachments/assets/1825a3c0-36bb-4668-8ebd-a0d33e3a10e4" />⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ๑ºั . ºั๑⠀ ⠀ ⠀ ⠀ ⠀ ⠀
 <img width="20" height="20" alt="Image" src="https://github.com/user-attachments/assets/aa85389a-bd83-44e8-8db9-dca332e321e3" />
   </div>
 </details>
@@ -72,16 +72,16 @@ $\small\color{#875556}{\textsf{ . }}$  <a href="https://github.com/RE1GNEIVN" ta
 
 <small>
 <div align="center">
-  𓂃⠀⠀ ‎ ๑ㅤ<img width="20" height="20" alt="Image" src="https://github.com/user-attachments/assets/6c6e4d8b-4400-4153-af7f-63e72faabbd0" />  ‎ ‎ㅤㅤ  . ​𝗖​̲𝗵​̲𝘆rᥱᎥ𑂘᥉ㅤㅤㅤ︵ㅤㅤ ₒᵣㅤㅤ - ,, իy𐐫ɾ𐓠ㅤ⠀⠀ ⠀꒱ ᩧ𓈒
+  𓂃⠀⠀ ‎࿔ 𝃛𝃛ㅤ<img width="20" height="20" alt="Image" src="https://github.com/user-attachments/assets/6c6e4d8b-4400-4153-af7f-63e72faabbd0" />  ‎ ‎ㅤㅤ  . ​𝗖​̲𝗵​̲𝘆rᥱᎥ𑂘᥉ㅤㅤㅤ𓈒 𓏼˚ㅤㅤ ₒᵣㅤㅤ - ,, իy𐐫ɾ𐓠ㅤ⠀⠀ ⠀꒱ ᩧ𓈒
 </div>⠀
   ㅤㅤㅤㅤㅤㅤㅤㅤㅤ
-  ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ⠀ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ ⠀⠀ ⠀⠀.ㅤㅤ⪩⪨.ㅤㅤㅤ'ㅤㅤㅤㅤㅤㅤ
+  ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ⠀ㅤㅤㅤㅤ ⑅⃛   ݁ㅤㅤㅤㅤ ⠀⠀ ⠀⠀.ㅤㅤ⪩⪨.ㅤㅤㅤ'ㅤㅤㅤㅤㅤ˚⑅།་
   ㅤㅤㅤઇ 　　 ݂ ֹ　
   ㅤㅤ 
   <div align="center">
  <br>
   
-  <details><summary>‎ ‎　　 ‎ ‎ ‎ $${\color{#‎d5e7f0} 𝓣akeꪀ}$$　 ‎ ‎　.　 ‎ 　 $${\color{#7594b2} ‎7teeꪀ!}$$‎　 ‎ ‎　 　<img width="52" height="18" alt="Image" src="https://github.com/user-attachments/assets/57914987-31e8-4ee6-92dd-10af6e4bc051" /> ‎  　 ‎ 　 ‎ ‎　 　 ‎ ‎ㅤ꒰ ESFP ꒱　 　<img width="20" height="20" alt="Image" src="https://github.com/user-attachments/assets/97a63219-6ce5-48f4-82c3-5e2329c1c421" /> </summary>ㅤ⠀ 
+  <details><summary>‎ ‎　　 ‎ ‎ ‎ $${\color{#‎d5e7f0} 𝓣akeꪀ}$$　 ‎ ‎　 ◌˚⑅‎ 　 $${\color{#7594b2} ‎7teeꪀ!}$$‎　 ‎ ‎　 　<img width="52" height="18" alt="Image" src="https://github.com/user-attachments/assets/57914987-31e8-4ee6-92dd-10af6e4bc051" /> ‎  　 ‎ 　 ‎ ‎　 　 ‎ ‎ㅤ 𐔌 ˖ ESFP ꒱　 　<img width="20" height="20" alt="Image" src="https://github.com/user-attachments/assets/97a63219-6ce5-48f4-82c3-5e2329c1c421" /> </summary>ㅤ⠀ 
 $\text{\color{#4F6ABA}big thanks to}$ㅤㅤㅤ
    <sub><a href="https://github.com/pt-fashion" target="_blank">PT-FASHION</a>
    </small>ㅤㅤ
