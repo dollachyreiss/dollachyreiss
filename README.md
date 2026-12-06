@@ -101,7 +101,7 @@ $\text{\color{#8ea3af}big}$ $\text{\color{#9eb1c1}thanks}$ $\text{\color{#aebdd0
 </details>
         </div>
 
-<sub><a href="https://rentry.co/etherealchyreignv" target="_blank">shared-𝗋𝖾𝗇𝗍𝗋𝗒</a> $\small\color{#000000}{\textsf{ㅤㅤㅤ}}$ <a href="https://c4nibaydoll.atabook.org/" target="_blank">新𝖻𝗈𝗈𝗄</a> $\small\color{#000000}{\textsf{ㅤㅤㅤ}}$ <a href="https://guns.lol/fragile4ngelll" target="_blank">guns.lol</a> $\small\color{#000000}{\textsf{ㅤㅤㅤ}}$<a href="https://plkadotbuwn.straw.page" target="_blank">straw</a>
+<sub><a href="https://rentry.co/etherealchyreignv" target="_blank">shared-𝗋𝖾𝗇𝗍𝗋𝗒</a> $\small\color{#000000}{\textsf{ㅤㅤㅤ}}$ <a href="https://c4nibaydoll.atabook.org/" target="_blank">新𝖻𝗈𝗈𝗄</a> $\small\color{#000000}{\textsf{ㅤㅤㅤ}}$ <a href="https://guns.lol/fragile4ngelll" target="_blank">guns.lol</a> $\small\color{#000000}{\textsf{ㅤㅤㅤ}}$<a href="https://4idiots.straw.page" target="_blank">shared-straw</a>
 </small>
 
 </td>
