@@ -76,7 +76,7 @@ $\small\color{#875556}{\textsf{ . }}$  <a href="https://github.com/RE1GNEIVN" ta
 </div>⠀
   ㅤㅤㅤㅤㅤㅤㅤㅤㅤ
   ㅤ ⑅⃛   ݁ㅤㅤㅤㅤ ⠀⠀ ⠀⠀.ㅤㅤ⪩⪨.ㅤㅤㅤ'ㅤㅤㅤㅤㅤ˚⑅།་
-  ㅤㅤㅤઇ 　　 ݂ ֹ　
+  ㅤㅤㅤઇ 　ㅤㅤㅤㅤ𓍼ㅤㅤㅤㅤ♡. ㅤㅤ⠀ㅤㅤㅤ　 ݂ ֹ　
   ㅤㅤ 
   <div align="center">
  <br>
