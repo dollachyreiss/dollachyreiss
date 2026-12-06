@@ -118,7 +118,7 @@ $\text{\color{#4F6ABA}big thanks to}$ㅤㅤㅤ
     <img width="156" height="156" alt="ezgif-47e1589732bee5c2" src="https://github.com/user-attachments/assets/695a2bff-a77b-42e0-ab84-3d3a58c9ae70" /> 
   </a>‎ ‎　 　 <a href="https://rentry.co/dollachyreiss"> 
    <img width="156" height="156" alt="ezgif-6f0645e009ebd7d3" src="https://github.com/user-attachments/assets/8935366c-61de-4665-91ac-755ca1f82807" />
-  </a> ‎ ‎　 　 <a href="https://colormytree.me/2026/01M8RRG03FWM3BC776GMFJ0GJ0">
+  </a> ‎ ‎　 　 <a href="https://pronouns.cc/@Angelic.dollie">
     <img width="156" height="156" alt="ezgif-60b8e67687fc5d0c (1)" src="https://github.com/user-attachments/assets/2595f9b8-aff0-4624-86a6-ba159aad64e5" />
   </a>
   <p>
@@ -128,26 +128,7 @@ $\text{\color{#4F6ABA}big thanks to}$ㅤㅤㅤ
 ㅤ<details>
   <summary>‎ ‎　　 ‎ ‎ ‎ SUM INFO!!! (if you're lazy to open rentry)ㅤㅤㅤ𝗐ℎ𝖾𝗋𝖾 ?　﹕　im u𝘀uαʅly　　 aɾo𝘂𝗻d ˚ ݂ ֹ 　　 toy 　　 ѕтαѕн 　, ID / SAFE SERVER ! ㅤㅤㅤㅤㅤㅤㅤ <img width="26" height="21" alt="Image" src="https://github.com/user-attachments/assets/fa6c521c-0bb9-4919-be60-41e8d343fd4c" />ㅤㅤㅤ ‎ ‎ ‎</summary>ㅤ⠀ 
 <div align="left">
-  ꒰ა︵ㅤㅤㅤㅤㅤㅤI'M $${\color{#9dbdce} AFK}$$ $${\color{#7594b2}MOST}$$ OF THE TIME so please w2i , I HAVE like 300 𝘴𝘵𝘺𝘭𝘦𝘴 𝘪𝘮 ⠀ ⠀ 𝘷𝘦𝘳𝘺 $${\color{#AAAAAA}𝘪𝘯𝘤𝘰𝘯𝘴𝘪𝘴𝘵𝘦𝘯𝘵}$$ he𝘩
-</div>
-
-<div align="center"> ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
-</div>
-
-
-<div align="left"> ——⠀ㅤㅤㅤㅤ i'm social awkward w/ new people, i 𝚖𝚒𝚐𝚑𝚝 be 𝙪𝙣𝙘𝙤𝙢𝙛𝙤𝙧𝙩𝙖𝙗𝙡𝙚⠀  if you ᴜsᴇ "😂" if we're ɴᴏᴛ⠀ $${\color{#AAAAAA}close}$$ 𝘦𝘯𝘰𝘶𝘨𝘩..
-</div>
-
-<div align="center"> ⠀ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
-</div>
-
-<div align="left"> ꒰ა︵ㅤㅤㅤㅤㅤ i'm so sorry⠀ ⠀ if you ᴡʜɪsᴘᴇʀᴇᴅ 𝗺𝗲 b𝔲t ⠀ ⠀ 𝗶 didn't repl𝘆... ⠀ ⠀ i get 𝘁𝗼𝗼 lat𝗲 𝗳or replies⠀ ⠀ $${\color{#‎AAAAAA}sometimes}$$ and only see ⠀ ⠀ the messages when the ⠀ ⠀ sender 𝙜𝙤𝙚𝙨 $${\color{#7594b2}offline}$$‎, but ɪ ᴘʀᴏᴍɪsᴇ i 𝙖𝙥𝙥𝙧𝙚𝙘𝙞𝙖𝙩𝙚 your interactions!!!!!!⠀ ⠀ 𝘼𝙉𝘿 i ⠀ ⠀ make a 𝙡𝙤𝙩 of $${\color{#‎9dbdce}miss-spellings}$$
-</div>
-
-<div align="center"> ⠀ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
-</div>
-
-<div align="left"> ——⠀ㅤㅤㅤㅤ DNI IFㅤ YOU'RE UNDER 15! ㅤAND ABOVE 23+ UNLESS IKㅤ YOU IRL. ㅤㅤㅤi always open for c+h~ (DNI LIST ㅤON ㅤSTRAWPAGE)
+  ꒰ა︵ㅤㅤㅤㅤㅤㅤI'M $${\color{#9dbdce} AFK}$$ $${\color{#7594b2}MOST}$$ OF THE TIME so please w2i , I HAVE like 300 𝘴𝘵𝘺𝘭𝘦𝘴 𝘪𝘮 ⠀ ⠀ 𝘷𝘦𝘳𝘺 $${\color{#AAAAAA}𝘪𝘯𝘤𝘰𝘯𝘴𝘪𝘴𝘵𝘦𝘯𝘵}$$ he𝘩, ㅤ i'm social awkward w/ new people, i 𝚖𝚒𝚐𝚑𝚝 be 𝙪𝙣𝙘𝙤𝙢𝙛𝙤𝙧𝙩𝙖𝙗𝙡𝙚⠀  if you ᴜsᴇ "😂" if we're ɴᴏᴛ⠀ $${\color{#AAAAAA}close}$$ 𝘦𝘯𝘰𝘶𝘨𝘩..ㅤ i'm so sorry⠀ ⠀ if you ᴡʜɪsᴘᴇʀᴇᴅ 𝗺𝗲 b𝔲t ⠀ ⠀ 𝗶 didn't repl𝘆... ⠀ ⠀ i get 𝘁𝗼𝗼 lat𝗲 𝗳or replies⠀ ⠀ $${\color{#‎AAAAAA}sometimes}$$ and only see ⠀ ⠀ the messages when the ⠀ ⠀ sender 𝙜𝙤𝙚𝙨 $${\color{#7594b2}offline}$$‎, but ɪ ᴘʀᴏᴍɪsᴇ i 𝙖𝙥𝙥𝙧𝙚𝙘𝙞𝙖𝙩𝙚 your interactions!!!!!!⠀ ⠀ 𝘼𝙉𝘿 i ⠀ ⠀ make a 𝙡𝙤𝙩 of $${\color{#‎9dbdce}miss-spellings}$$,⠀ㅤㅤㅤ DNI IFㅤ YOU'RE UNDER 15! ㅤAND ABOVE 23+ UNLESS IKㅤ YOU IRL. ㅤㅤㅤi always open for c+h~ (DNI LIST ㅤON ㅤSTRAWPAGE)
 </div>
 
 </details>ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ ⠀ ⠀⠀ ⠀ ⠀⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ ⠀ ⠀⠀ ⠀ ⠀⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ ⠀ ⠀⠀ ⠀ ⠀⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀  ⠀ 
