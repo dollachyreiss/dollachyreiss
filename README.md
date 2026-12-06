@@ -3,7 +3,7 @@
 <html>
  <div align="center">
 
- $${\color{#8ea3af}M}$$ Y ALT!ㅤㅤ 
+ $${\color{#8ea3af}My}$$ $${\color{#B0BFD2}ALT}$$ㅤㅤ 
   <a href="Https://github.com/SLEEPING4NGEL">
   <img width="20" height="20" alt="Image" src="https://github.com/user-attachments/assets/caf07dc5-5133-43e8-8ab1-58dbcae97a44" />
 </a>ㅤㅤㅤ&ㅤㅤㅤ<a href="Https://github.com/PUPPYC4LEBS">
