@@ -72,7 +72,7 @@ $\small\color{#875556}{\textsf{ . }}$  <a href="https://github.com/RE1GNEIVN" ta
 
 <small>
 <div align="center">
-  𓂃⠀⠀ ‎ ๑ㅤ<img width="20" height="20" alt="Image" src="https://github.com/user-attachments/assets/6c6e4d8b-4400-4153-af7f-63e72faabbd0" />  ‎ ‎ㅤㅤ   ᥴհყrᥱᎥ𑂘᥉ㅤㅤㅤ︵ㅤㅤ ₒᵣㅤㅤ - ,, իⴘ𐐫ɾ𐓠ㅤ⠀⠀ ⠀꒱ ᩧ𓈒
+  𓂃⠀⠀ ‎ ๑ㅤ<img width="20" height="20" alt="Image" src="https://github.com/user-attachments/assets/6c6e4d8b-4400-4153-af7f-63e72faabbd0" />  ‎ ‎ㅤㅤ   ​̲𝗖​̲𝗵​̲𝘆rᥱᎥ𑂘᥉ㅤㅤㅤ︵ㅤㅤ ₒᵣㅤㅤ - ,, իy𐐫ɾ𐓠ㅤ⠀⠀ ⠀꒱ ᩧ𓈒
 </div>⠀
   ㅤㅤㅤㅤㅤㅤㅤㅤㅤ
   ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ⠀ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ ⠀⠀ ⠀⠀.ㅤㅤ⪩⪨.ㅤㅤㅤ'ㅤㅤㅤㅤㅤㅤ
@@ -126,7 +126,7 @@ $\text{\color{#4F6ABA}big thanks to}$ㅤㅤㅤ
 </div>
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 ㅤ<details>
-  <summary>‎ ‎　　 ‎ ‎ ‎ SUM INFO!!! (if you're lazy to open rentry)ㅤㅤㅤ𝗐ℎ𝖾𝗋𝖾 ?　﹕　im u𝘀uαʅly　　 aɾo𝘂𝗻d ˚ ݂ ֹ 　　 toy 　　 ѕтαѕн 　, ID / SAFE SERVER ! ㅤㅤㅤㅤㅤㅤㅤ <img width="26" height="21" alt="Image" src="https://github.com/user-attachments/assets/fa6c521c-0bb9-4919-be60-41e8d343fd4c" />ㅤㅤㅤ ‎ ‎ ‎</summary>ㅤ⠀ 
+  <summary>‎ ‎　　 ‎ ‎ ‎ 𝗦𝗨𝗠 𝗜𝗡𝗙𝗢!! (if yσu're lαzy to σpen rҽntry)ㅤㅤㅤ𝗐ℎ𝖾ɾ𝖾 ?　﹕　im u𝘀υαlly　　 aɾo𝘂𝗻d ˚ ݂ ֹ 　　 toy 　　 ѕтαѕн 　, 𝗜𝗗 / 𝗦𝗔𝗙𝗘 SERVER ! ㅤㅤㅤㅤㅤㅤㅤ <img width="26" height="21" alt="Image" src="https://github.com/user-attachments/assets/fa6c521c-0bb9-4919-be60-41e8d343fd4c" />ㅤㅤㅤ ‎ ‎ ‎</summary>ㅤ⠀ 
 <div align="left">
   ꒰ა︵ㅤㅤㅤㅤㅤㅤI'M $${\color{#9dbdce} AFK}$$ $${\color{#7594b2}MOST}$$ OF THE TIME so please w2i , I HAVE like 300 𝘴𝘵𝘺𝘭𝘦𝘴 𝘪𝘮 ⠀ ⠀ 𝘷𝘦𝘳𝘺 $${\color{#AAAAAA}𝘪𝘯𝘤𝘰𝘯𝘴𝘪𝘴𝘵𝘦𝘯𝘵}$$ he𝘩, ㅤ i'm social awkward w/ new people, i 𝚖𝚒𝚐𝚑𝚝 be 𝙪𝙣𝙘𝙤𝙢𝙛𝙤𝙧𝙩𝙖𝙗𝙡𝙚⠀  if you ᴜsᴇ "😂" if we're ɴᴏᴛ⠀ $${\color{#AAAAAA}close}$$ 𝘦𝘯𝘰𝘶𝘨𝘩..ㅤ i'm so sorry⠀ ⠀ if you ᴡʜɪsᴘᴇʀᴇᴅ 𝗺𝗲 b𝔲t ⠀ ⠀ 𝗶 didn't repl𝘆... ⠀ ⠀ i get 𝘁𝗼𝗼 lat𝗲 𝗳or replies⠀ ⠀ $${\color{#‎AAAAAA}sometimes}$$ and only see ⠀ ⠀ the messages when the ⠀ ⠀ sender 𝙜𝙤𝙚𝙨 $${\color{#7594b2}offline}$$‎, but ɪ ᴘʀᴏᴍɪsᴇ i 𝙖𝙥𝙥𝙧𝙚𝙘𝙞𝙖𝙩𝙚 your interactions!!!!!!⠀ ⠀ 𝘼𝙉𝘿 i ⠀ ⠀ make a 𝙡𝙤𝙩 of $${\color{#‎9dbdce}miss-spellings}$$,⠀ㅤㅤㅤ DNI IFㅤ YOU'RE UNDER 15! ㅤAND ABOVE 23+ UNLESS IKㅤ YOU IRL. ㅤㅤㅤi always open for c+h~ (DNI LIST ㅤON ㅤSTRAWPAGE)
 </div>
