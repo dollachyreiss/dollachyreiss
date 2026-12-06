@@ -116,7 +116,7 @@ $\text{\color{#4F6ABA}big thanks to}$ㅤㅤㅤ
   <br>
   <a href="https://colormytree.me/2026/01M8RRG03FWM3BC776GMFJ0GJ0">
     <img width="156" height="156" alt="ezgif-47e1589732bee5c2" src="https://github.com/user-attachments/assets/695a2bff-a77b-42e0-ab84-3d3a58c9ae70" /> 
-  </a>‎ ‎　 　 <a href="https://rentry.co/dollachyreiss"> 
+  </a>‎ ‎　 　 <a href="https://rentry.co/chinoy"> 
    <img width="156" height="156" alt="ezgif-6f0645e009ebd7d3" src="https://github.com/user-attachments/assets/8935366c-61de-4665-91ac-755ca1f82807" />
   </a> ‎ ‎　 　 <a href="https://pronouns.cc/@Angelic.dollie">
     <img width="156" height="156" alt="ezgif-60b8e67687fc5d0c (1)" src="https://github.com/user-attachments/assets/2595f9b8-aff0-4624-86a6-ba159aad64e5" />
